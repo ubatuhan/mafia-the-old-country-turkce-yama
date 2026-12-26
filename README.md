@@ -8,16 +8,13 @@
 - `29.182` metin satırı yerel yapay zekâ modeli (`gemma3:12b`) kullanılarak Türkçeye çevrilmiştir.
 
 ## Kurulum
-1. **Releases** bölümünden `MafiaOldCountry_TurkceYama.zip` dosyasını indirin ve arşivden çıkarın.
-2. Oyunun kurulu olduğu klasördeki şu dizine gidin:
-   `...\Mafia The Old Country\MafiaTheOldCountry\Content\Paks\`
-3. Eğer yoksa `~mods` adında yeni bir klasör oluşturun.
-4. `TurkceYama_P.pak` dosyasını `~mods` klasörünün içine kopyalayın.
-5. Oyunu başlatın ve oyun metin dilinin **İngilizce** seçili olduğundan emin olun.
+1. **Releases** bölümünden `MafiaOldCountry_TurkceYama.zip` dosyasını oyunun kurulu olduğu klasördeki şu dizine çıkarın:
+   `...\Mafia The Old Country\MafiaTheOldCountry\Content\Paks\`.
+2. Oyunu başlatın ve oyun metin dilinin **İngilizce** seçili olduğundan emin olun.
 
 ## Kaldırma
 `...\MafiaTheOldCountry\Content\Paks\~mods\TurkceYama_P.pak` dosyasını silmeniz yeterlidir.
 
 ## Notlar
-- Bu yama Steam sürümü ile hazırlanmıştır.
+- Bu yama Steam sürümü için hazırlanmıştır. Diğer versiyonlar üzerinde test edilmemiştir.
 - Oyun güncellemeleri veya DLC'ler sonrasında yeni eklenen bazı satırlar İngilizce görünebilir.
