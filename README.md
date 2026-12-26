@@ -8,7 +8,7 @@
 - `29.182` metin satırı yerel yapay zekâ modeli (`gemma3:12b`) kullanılarak Türkçeye çevrilmiştir.
 
 ## Kurulum
-1. **Releases** bölümünden `MafiaOldCountry_TurkceYama.zip` dosyasını oyunun kurulu olduğu klasördeki şu dizine çıkarın:
+1. **Releases** bölümünden `MafiaOldCountry_TurkceYama.zip` dosyasını indirip oyunun kurulu olduğu klasördeki şu dizine çıkarın:
    `...\Mafia The Old Country\MafiaTheOldCountry\Content\Paks\`.
 2. Oyunu başlatın ve oyun metin dilinin **İngilizce** seçili olduğundan emin olun.
 
